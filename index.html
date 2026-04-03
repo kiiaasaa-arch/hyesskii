@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hyesski</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet"><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+min-height:100vh;
+background:url('bg.jpg') center/cover fixed;
+}
+
+.overlay{
+min-height:100vh;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(3px);
+padding:40px 15px 80px;
+position:relative;
+}
+
+/* single blue butterfly bottom */
+
+
+.overlay::after{
+content:"";
+position:fixed;
+bottom:40px;
+right:30px;
+width:140px;
+height:140px;
+background:url('https://pngimg.com/uploads/butterfly/butterfly_PNG1038.png') no-repeat center/contain;
+opacity:.8;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+@media(max-width:700px){
+.container{
+grid-template-columns:1fr;
+}
+}
+
+.card{
+background:rgba(255,255,255,.75);
+border-radius:30px;
+padding:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+border:1px solid rgba(255,255,255,.6);
+position:relative;
+overflow:hidden;
+}
+
+/* soft static border */
+.card{
+background:rgba(255,255,255,.75);
+border-radius:30px;
+padding:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+border:1px solid rgba(180,200,255,.6);
+position:relative;
+overflow:hidden;
+}
+
+100%{transform:translateX(100%)}
+}
+
+.profile{
+grid-column:1/-1;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+gap:10px;
+}
+
+.profile img{
+width:95px;
+height:95px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid white;
+}
+
+.name{
+font-size:22px;
+font-weight:500;
+}
+
+.bio{
+font-size:13px;
+opacity:.7;
+margin-top:4px;
+}
+
+.title{
+font-size:13px;
+letter-spacing:2px;
+margin-bottom:12px;
+opacity:.6;
+}
+
+.text{
+font-size:14px;
+line-height:1.8;
+}
+
+.badges{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+}
+
+.badge{
+background:white;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+}
+
+.poetry{
+font-family:'Playfair Display',serif;
+font-style:italic;
+text-align:center;
+line-height:2;
+}
+
+.full{
+grid-column:1/-1;
+}
+
+
+/* dreamy bubbles */
+.bubbles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.bubbles span{
+position:absolute;
+bottom:-50px;
+width:20px;
+height:20px;
+background:rgba(255,255,255,0.5);
+border-radius:50%;
+animation:rise 20s infinite ease-in;
+backdrop-filter:blur(2px);
+}
+
+.bubbles span:nth-child(1){left:10%;animation-duration:18s}
+.bubbles span:nth-child(2){left:20%;animation-duration:22s;width:12px;height:12px}
+.bubbles span:nth-child(3){left:35%;animation-duration:16s}
+.bubbles span:nth-child(4){left:50%;animation-duration:25s;width:15px;height:15px}
+.bubbles span:nth-child(5){left:65%;animation-duration:19s}
+.bubbles span:nth-child(6){left:80%;animation-duration:23s;width:18px;height:18px}
+.bubbles span:nth-child(7){left:90%;animation-duration:17s}
+
+@keyframes rise{
+0%{transform:translateY(0) scale(1);opacity:0}
+10%{opacity:.6}
+100%{transform:translateY(-110vh) scale(1.4);opacity:0}
+}
+
+.light{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:radial-gradient(circle at 30% 20%, rgba(255,255,255,0.35), transparent 40%),
+radial-gradient(circle at 70% 40%, rgba(255,255,255,0.25), transparent 45%);
+pointer-events:none;
+}
+
+
+25%{transform:translateX(25vw) translateY(-40px) rotate(8deg)}
+50%{transform:translateX(50vw) translateY(30px) rotate(-5deg)}
+75%{transform:translateX(75vw) translateY(-30px) rotate(6deg)}
+100%{transform:translateX(120vw) translateY(0) rotate(0deg)}
+}
+</style></head>
+<body><div class="overlay">
+<div class="butterfly-static"></div>
+<div class="light"></div>
+<div class="bubbles">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div><div class="container"><div class="card profile">
+<img src="pp.jpg">
+<div>
+<div class="name">Saskiya Rahma Yanti</div>
+<div class="bio"> aesthetic • calm mind • slow days • soft</div>
+</div>
+</div><div class="card">
+<div class="title">⋆.˚✮ PERSONAL DATA ✮˚.⋆</div>
+<p class="text">Nama Lenkap:Saskiya Rahma Yanti</p>
+<p class="text">Nama Panggilan: Kia</p>
+<p class="text">Tanggal Lahir:17 maret 2011</p>
+<p class="text">Nomor HP:0838-6196-3134 </p>
+<p class="text">Alamat:Bener, Majenang, Jawa Tengah
+
+<p class="text">ㅤㅤㅤㅤㅤㅤ𓇼⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼</p>
+</div><div class="card">
+<div class="title">‧₊˚🖇EDUCATION✩ ₊˚</div>
+<p class="text">
+  Sd Bener 02</p>
+  <p class="text">Smp Islam Majenang</p>
+ <p class="text"> SMK Komputama Majenang</p>
+ <p class="text">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓍊𓋼𓍊𓋼𓍊</p>
+</div><div class="card">
+<div class="title">.☘︎ ݁˖MY HOBBIESS.☘</div>
+<div class="badges">
+<div class="badge">Baca au favorit𓂃✍︎</div>
+<div class="badge">Menulis cerita𓂃🖊 </div>
+<div class="badge">Nonton Drama 24/7🎬 </div>
+
+<div class="badge">Dengerin lagu 🕸🎵🎧..</div>
+</div>
+</div><div class="card">
+<div class="title">⋆˚꩜｡Likes⋆˚꩜｡</div>
+<p class="text">seoul, melbourne, shanghai, tokyo, matcha, mochi, sunset, and sunrise.</p>
+<p class="text">ㅤㅤㅤㅤㅤㅤㅤㅤ⊹ . 𓃹. ݁ ⊹ . ݁˖</p>
+</div><div class="card">
+<div class="title">ABOUT ME!!.ᐟ</div>
+<p class="text">Aku suka langit tenang, awan pelan, dan suasana lembut yang damai. 
+Hal-hal sederhana seperti cahaya pagi, kupu-kupu, dan angin pelan 
+membuatku merasa nyaman..</p>
+<p class="text">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𐦂𖨆𐀪𖠋</p>
+</div><div class="card">
+<div class="title">.𖥔 ݁SKILL.𖥔 </div>
+<div class="badges">
+<div class="badge">Menulis cerita 𓂃✍︎</div>
+<div class="badge">Membuat cover au⋆˚🐾˖°</div>
+<div class="badge">Mengedit vidio ⌯⌲</div>
+<p class="text">ㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓍯𓂃𓏧♡</p>
+</div>
+</div><div class="card">
+<div class="title">SOCIALᶻ 𝗓 𐰁</div>
+<p class="text">instagram:@kya_matcha<br>tiktok:@hekiui<br>email:saskiyarahmayanti17@gmail.com</p>
+<p class="text">ㅤㅤㅤㅤㅤㅤㅤ°‧ 𓆝 𓆟 𓆞 ·｡</p>
+</div><div class="card full">
+<div class="poetry">
+  "life didn't have to be perfect for it to shine. It's the litle moments that make your life twinkle"</div>
+ <p class="poetry"> TwinklingWatermelon</p>
+ <div class="text" "poetry">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤViva La Vida!</div>
+</div></div></div></body>
+</html>
